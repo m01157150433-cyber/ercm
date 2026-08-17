@@ -1,0 +1,21 @@
+# Secrets & local config
+config.php
+db_check.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Dependencies (if added later)
+/vendor/
+composer.lock
+
+# Temp / exports
+*.tmp
+*.bak
+/tmp/

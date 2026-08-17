@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-RPH System User Manual</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #34495e;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+        h4 {
+            color: #34495e;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        ul, ol {
+            margin-bottom: 15px;
+            padding-left: 30px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .toc {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .toc h2 {
+            margin-top: 0;
+            border: none;
+            padding: 0;
+        }
+        .toc ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        .toc li {
+            margin-bottom: 5px;
+        }
+        .toc a {
+            text-decoration: none;
+            color: #3498db;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        .warning {
+            background: #f8d7da;
+            padding: 15px;
+            border-left: 4px solid #dc3545;
+            margin: 15px 0;
+        }
+        .info {
+            background: #d1ecf1;
+            padding: 15px;
+            border-left: 4px solid #17a2b8;
+            margin: 15px 0;
+        }
+        .step {
+            background: #e8f5e8;
+            padding: 10px;
+            border-left: 4px solid #28a745;
+            margin: 10px 0;
+        }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .feature-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .icon {
+            font-size: 1.2em;
+            margin-right: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>e-RPH System User Manual</h1>
+        
+        <div class="toc">
+            <h2>Table of Contents</h2>
+            <ul>
+                <li><a href="#introduction">1. Introduction</a></li>
+                <li><a href="#system-requirements">2. System Requirements</a></li>
+                <li><a href="#getting-started">3. Getting Started</a></li>
+                <li><a href="#login-and-authentication">4. Login and Authentication</a></li>
+                <li><a href="#dashboard-overview">5. Dashboard Overview</a></li>
+                <li><a href="#teacher-functions">6. Teacher Functions</a></li>
+                <li><a href="#administrator-functions">7. Administrator Functions</a></li>
+                <li><a href="#profile-management">8. Profile Management</a></li>
+                <li><a href="#system-settings">9. System Settings</a></li>
+                <li><a href="#troubleshooting">10. Troubleshooting</a></li>
+                <li><a href="#appendix">11. Appendix</a></li>
+            </ul>
+        </div>
+
+        <div id="introduction">
+            <h2>1. Introduction</h2>
+            
+            <h3>What is e-RPH?</h3>
+            <p>e-RPH (Electronic Rancangan Pengajaran Harian) is a comprehensive digital teaching management system designed to help educators manage their daily teaching activities, record teaching sessions, and generate reports efficiently. The system supports multiple languages (English, Chinese, Malay) and provides both teacher and administrator interfaces.</p>
+            
+            <h3>Key Features</h3>
+            <div class="feature-list">
+                <div class="feature-item">
+                    <h4><span class="icon">📚</span>Teaching Record Management</h4>
+                    <p>Create, view, and manage daily teaching records with detailed information about classes, subjects, and topics.</p>
+                </div>
+                <div class="feature-item">
+                    <h4><span class="icon">🌐</span>Multi-language Support</h4>
+                    <p>Interface available in English, Chinese, and Malay for diverse user needs.</p>
+                </div>
+                <div class="feature-item">
+                    <h4><span class="icon">👥</span>User Management</h4>
+                    <p>Comprehensive user administration for system administrators to manage all users.</p>
+                </div>
+                <div class="feature-item">
+                    <h4><span class="icon">⚙️</span>Class & Subject Management</h4>
+                    <p>Organize classes, subjects, and chapters systematically for better teaching organization.</p>
+                </div>
+                <div class="feature-item">
+                    <h4><span class="icon">📄</span>PDF Export</h4>
+                    <p>Generate and export teaching records as professional PDF documents.</p>
+                </div>
+                <div class="feature-item">
+                    <h4><span class="icon">📱</span>Responsive Design</h4>
+                    <p>Works seamlessly on desktop and mobile devices with adaptive interface.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="system-requirements">
+            <h2>2. System Requirements</h2>
+            
+            <h3>Minimum Requirements</h3>
+            <ul>
+                <li><strong>Web Browser:</strong> Chrome 80+, Firefox 75+, Safari 13+, Edge 80+</li>
+                <li><strong>Internet Connection:</strong> Stable internet connection required</li>
+                <li><strong>Screen Resolution:</strong> Minimum 1024x768 pixels</li>
+                <li><strong>JavaScript:</strong> Must be enabled in browser</li>
+            </ul>
+            
+            <h3>Recommended Requirements</h3>
+            <ul>
+                <li><strong>Web Browser:</strong> Latest version of Chrome, Firefox, Safari, or Edge</li>
+                <li><strong>Screen Resolution:</strong> 1920x1080 pixels or higher</li>
+                <li><strong>Internet Connection:</strong> High-speed broadband connection</li>
+            </ul>
+        </div>
+
+        <div id="getting-started">
+            <h2>3. Getting Started</h2>
+            
+            <h3>Accessing the System</h3>
+            <div class="step">
+                <p><strong>Step 1:</strong> Open your web browser</p>
+                <p><strong>Step 2:</strong> Navigate to the e-RPH system URL provided by your administrator</p>
+                <p><strong>Step 3:</strong> You will be redirected to the login page</p>
+            </div>
+            
+            <h3>First Time Setup</h3>
+            <div class="info">
+                <p>If you are a new user, contact your system administrator to:</p>
+                <ul>
+                    <li>Create your user account</li>
+                    <li>Set your initial password</li>
+                    <li>Assign appropriate user role (Teacher or Administrator)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="login-and-authentication">
+            <h2>4. Login and Authentication</h2>
+            
+            <p>The login page is your entry point to the e-RPH system. The interface features a modern dark theme with a semi-transparent login form against a beautiful gradient background.</p>
+            
+            <h3>Login Page Interface with Numbered Arrows</h3>
+            <p>The following explanation corresponds to numbered arrows in the login page interface image. Each arrow points to a specific element that serves a particular function in the login process.</p>
+            
+            <h4>🔝 Arrow 1: Language Selector</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top-right corner of the screen</li>
+                    <li><strong>Style:</strong> Dark blue rounded rectangular button</li>
+                    <li><strong>Icon:</strong> Globe icon (🌐)</li>
+                    <li><strong>Text:</strong> "EN" indicating current language (English)</li>
+                    <li><strong>Dropdown Arrow:</strong> Small arrow indicating dropdown functionality</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Allows users to change the system interface language</li>
+                    <li><strong>Available Options:</strong> English (EN), Chinese (中文), Malay (BM)</li>
+                    <li><strong>Immediate Effect:</strong> Interface changes language instantly upon selection</li>
+                    <li><strong>User Experience:</strong> Provides accessibility for multilingual users</li>
+                </ul>
+            </div>
+            
+            <h4>🖥️ Arrow 2: Desktop Mode Button</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top-right corner, next to language selector</li>
+                    <li><strong>Style:</strong> Dark blue rounded rectangular button</li>
+                    <li><strong>Icon:</strong> Desktop computer icon (🖥️)</li>
+                    <li><strong>Text:</strong> "Desktop" indicating display mode</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Selects desktop display mode for optimal desktop experience</li>
+                    <li><strong>Alternative:</strong> Mobile mode for mobile devices</li>
+                    <li><strong>Interface Optimization:</strong> Ensures full-featured interface on desktop computers</li>
+                    <li><strong>User Preference:</strong> Allows users to choose their preferred display mode</li>
+                </ul>
+            </div>
+            
+            <h4>🌓 Arrow 3: Theme Toggle Button</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top-right corner, next to desktop button</li>
+                    <li><strong>Style:</strong> Small circular button</li>
+                    <li><strong>Icon:</strong> Half-moon and half-sun icon (🌓)</li>
+                    <li><strong>Current State:</strong> Indicates current theme (dark/light)</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Toggles between light and dark themes</li>
+                    <li><strong>Visual Feedback:</strong> Icon changes to reflect current theme</li>
+                    <li><strong>User Preference:</strong> Saves theme preference for future sessions</li>
+                    <li><strong>Accessibility:</strong> Provides visual comfort options for different lighting conditions</li>
+                </ul>
+            </div>
+            
+            <h4>📋 Arrow 4: Login Form Header</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top of the central login form card</li>
+                    <li><strong>Title:</strong> "Welcome" in large white text</li>
+                    <li><strong>Subtitle:</strong> "Login · e-RPH" in smaller light grey text</li>
+                    <li><strong>Background:</strong> Semi-transparent dark grey card with rounded corners</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Branding:</strong> Identifies the system and welcomes users</li>
+                    <li><strong>Visual Hierarchy:</strong> Establishes the form as the main focus</li>
+                    <li><strong>User Orientation:</strong> Clearly indicates this is the login area</li>
+                </ul>
+            </div>
+            
+            <h4>👤 Arrow 5: Username Input Field</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> First input field in the login form</li>
+                    <li><strong>Label:</strong> "Username" in light grey text above the field</li>
+                    <li><strong>Input Box:</strong> Light blue-grey rounded rectangular field</li>
+                    <li><strong>Pre-filled Value:</strong> "admin" (example username)</li>
+                    <li><strong>Placeholder:</strong> Shows example username for guidance</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Accepts user's username for authentication</li>
+                    <li><strong>Input Validation:</strong> Validates username format and existence</li>
+                    <li><strong>User Guidance:</strong> Pre-filled example helps users understand expected format</li>
+                    <li><strong>Required Field:</strong> Must be filled for successful login</li>
+                </ul>
+            </div>
+            
+            <h4>🔒 Arrow 6: Password Input Field</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Second input field in the login form</li>
+                    <li><strong>Label:</strong> "Password" in light grey text above the field</li>
+                    <li><strong>Input Box:</strong> Dark grey rounded rectangular field</li>
+                    <li><strong>Display:</strong> Six asterisks (******) for security</li>
+                    <li><strong>Eye Icon:</strong> Red pupil within white eye shape for toggling password visibility</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Accepts user's password for authentication</li>
+                    <li><strong>Security Feature:</strong> Password is hidden by default for privacy</li>
+                    <li><strong>Visibility Toggle:</strong> Eye icon allows users to verify their password</li>
+                    <li><strong>Required Field:</strong> Must be filled for successful login</li>
+                </ul>
+            </div>
+            
+            <h4>🔵 Arrow 7: Sign In Button</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Bottom of the login form</li>
+                    <li><strong>Style:</strong> Prominent bright blue rounded rectangular button</li>
+                    <li><strong>Text:</strong> "Sign in" in white</li>
+                    <li><strong>Size:</strong> Full width of the form for easy clicking</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Submits login credentials for authentication</li>
+                    <li><strong>Form Submission:</strong> Triggers the login process</li>
+                    <li><strong>User Action:</strong> Main call-to-action button for login</li>
+                    <li><strong>Validation:</strong> Validates credentials before proceeding</li>
+                </ul>
+            </div>
+            
+            <h4>© Arrow 8: Copyright Information</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Bottom of the login form card</li>
+                    <li><strong>Text:</strong> "© 2025 · e-RPH · All rights reserved."</li>
+                    <li><strong>Style:</strong> Small light grey text</li>
+                    <li><strong>Alignment:</strong> Centered at the bottom</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Legal Information:</strong> Displays copyright and ownership details</li>
+                    <li><strong>Branding:</strong> Reinforces system identity</li>
+                    <li><strong>Professional Appearance:</strong> Adds credibility to the interface</li>
+                </ul>
+            </div>
+            
+            <h3>How to Login</h3>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Open your web browser and navigate to the e-RPH system URL</p>
+                <p><strong>Step 2:</strong> Enter your username in the "Username" field</p>
+                <p><strong>Step 3:</strong> Enter your password in the "Password" field</p>
+                <p><strong>Step 4:</strong> (Optional) Click the eye icon to verify your password</p>
+                <p><strong>Step 5:</strong> (Optional) Use the top-right controls to select language, display mode, or theme</p>
+                <p><strong>Step 6:</strong> Click the blue "Sign in" button</p>
+                <p><strong>Step 7:</strong> You will be redirected to the dashboard upon successful login</p>
+            </div>
+            
+            <h3>Login Troubleshooting</h3>
+            
+            <div class="warning">
+                <h4>Invalid Username or Password</h4>
+                <ul>
+                    <li>Verify your username and password are correct</li>
+                    <li>Check for typos in your credentials</li>
+                    <li>Contact your administrator if you forgot your password</li>
+                </ul>
+            </div>
+            
+            <div class="warning">
+                <h4>Account Locked</h4>
+                <ul>
+                    <li>Contact your system administrator</li>
+                    <li>Wait for account to be unlocked</li>
+                </ul>
+            </div>
+            
+            <div class="warning">
+                <h4>Browser Issues</h4>
+                <ul>
+                    <li>Clear your browser cache and cookies</li>
+                    <li>Try a different web browser</li>
+                    <li>Ensure JavaScript is enabled</li>
+                </ul>
+            </div>
+            
+            <h3>Logging Out</h3>
+            <div class="step">
+                <p><strong>Step 1:</strong> Click on your username in the top-right corner</p>
+                <p><strong>Step 2:</strong> Select "Logout" from the dropdown menu</p>
+                <p><strong>Step 3:</strong> You will be redirected to the login page</p>
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="dashboard-overview">
+            <h2>5. Dashboard Overview</h2>
+            
+            <p>The e-RPH dashboard is your central command center for managing teaching activities. The interface is designed with numbered sections for easy navigation and understanding. Let's explore each section step by step:</p>
+            
+            <h3>Dashboard Layout Overview</h3>
+            <p>The dashboard consists of three main areas:</p>
+            <ul>
+                <li><strong>Top Navigation Bar:</strong> Contains system title, user information, and logout button</li>
+                <li><strong>Sidebar Navigation:</strong> Main menu for accessing different features (marked with house icon)</li>
+                <li><strong>Main Content Area:</strong> Displays dashboard statistics, charts, and recent activities</li>
+            </ul>
+            
+            <h3>Dashboard Interface with Numbered Arrows</h3>
+            <p>The following explanation corresponds to numbered arrows in the dashboard interface image. Each arrow points to a specific area that serves a particular function in the system.</p>
+            
+            <h4>📊 Arrow 1: Total Users Summary Card</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top-left summary card in the main content area</li>
+                    <li><strong>Icon:</strong> Three purple person silhouettes</li>
+                    <li><strong>Number Display:</strong> "3" in large text</li>
+                    <li><strong>Label:</strong> "Total Users" below the number</li>
+                    <li><strong>Color Scheme:</strong> Blue gradient background with white text</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Displays the total count of registered users in the system</li>
+                    <li><strong>Real-time Data:</strong> Updates automatically when new users are added or removed</li>
+                    <li><strong>Quick Reference:</strong> Provides administrators with immediate visibility into user base size</li>
+                    <li><strong>Current Value:</strong> Shows 3 total users in the system</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Arrow 2: Total Teaching Records Summary Card</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top-center summary card in the main content area</li>
+                    <li><strong>Icon:</strong> Stack of colorful documents</li>
+                    <li><strong>Number Display:</strong> "2" in large text</li>
+                    <li><strong>Label:</strong> "total_teaching_records" below the number</li>
+                    <li><strong>Color Scheme:</strong> Green gradient background with white text</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Shows the total number of teaching records created in the system</li>
+                    <li><strong>Data Source:</strong> Counts all teaching records from the database</li>
+                    <li><strong>Usage Tracking:</strong> Helps monitor teaching activity levels</li>
+                    <li><strong>Current Value:</strong> Displays 2 total teaching records</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Arrow 3: Total Teachers Summary Card</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Top-right summary card in the main content area</li>
+                    <li><strong>Icon:</strong> Person with glasses and graduation cap (teacher icon)</li>
+                    <li><strong>Number Display:</strong> "2" in large text</li>
+                    <li><strong>Label:</strong> "Total Teachers" below the number</li>
+                    <li><strong>Color Scheme:</strong> Orange gradient background with white text</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Function and Purpose</h4>
+                <ul>
+                    <li><strong>Primary Function:</strong> Displays the count of users with teacher role</li>
+                    <li><strong>Role Filtering:</strong> Only counts users where role = 'teacher'</li>
+                    <li><strong>Staff Monitoring:</strong> Helps track teaching staff numbers</li>
+                    <li><strong>Current Value:</strong> Shows 2 total teachers in the system</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Arrow 4: Recent Teaching Records Section</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Bottom section of the main content area</li>
+                    <li><strong>Title:</strong> "recent_teaching_records" with document icon and blue underline</li>
+                    <li><strong>Layout:</strong> Two teaching record cards displayed side by side</li>
+                    <li><strong>Background:</strong> Dark theme with card-based layout</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Teaching Record Card 1 (Left Card)</h4>
+                <ul>
+                    <li><strong>Record ID:</strong> 1122</li>
+                    <li><strong>Date Badge:</strong> "2025-09-12" in blue pill-shaped tag</li>
+                    <li><strong>Class Information:</strong> "teataete" with graduation cap icon</li>
+                    <li><strong>Subject Information:</strong> "gayyang" with book stack icon</li>
+                    <li><strong>Chapter Information:</strong> "oindada" with document icon</li>
+                    <li><strong>Time Information:</strong> "08:00 - 09:00" with clock icon</li>
+                    <li><strong>Action Button:</strong> "View details" blue button at bottom right</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Teaching Record Card 2 (Right Card)</h4>
+                <ul>
+                    <li><strong>Record ID:</strong> 113</li>
+                    <li><strong>Date Badge:</strong> "2025-09-09" in blue pill-shaped tag</li>
+                    <li><strong>Class Information:</strong> "mvsi" with graduation cap icon</li>
+                    <li><strong>Subject Information:</strong> "gayyang" with book stack icon</li>
+                    <li><strong>Chapter Information:</strong> "oindada" with document icon</li>
+                    <li><strong>Time Information:</strong> "08:00 - 09:00" with clock icon</li>
+                    <li><strong>Action Button:</strong> "View details" blue button at bottom right</li>
+                </ul>
+            </div>
+            
+            <h4>📋 Arrow 5: Sidebar Navigation Menu</h4>
+            <div class="step">
+                <h4>Location and Appearance</h4>
+                <ul>
+                    <li><strong>Position:</strong> Left side of the screen, vertical navigation panel</li>
+                    <li><strong>Header:</strong> "e-RPH" title with "ADMIN" role indicator below</li>
+                    <li><strong>Active Indicator:</strong> Dashboard item highlighted in blue with house icon</li>
+                    <li><strong>Background:</strong> Dark blue theme with white text</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Navigation Menu Items (Top to Bottom)</h4>
+                <ul>
+                    <li>🏠 <strong>Dashboard</strong> - System overview (currently active, highlighted in blue)</li>
+                    <li>👥 <strong>Manage Users</strong> - User administration (admin only)</li>
+                    <li>📊 <strong>View Teaching Records</strong> - Browse teaching records</li>
+                    <li>➕ <strong>Add Teaching Record</strong> - Create new teaching records</li>
+                    <li>⚙️ <strong>Manage Class</strong> - Class management (admin only)</li>
+                    <li>📚 <strong>Manage Subject</strong> - Subject management (admin only)</li>
+                    <li>📑 <strong>Manage Chapter</strong> - Chapter management (admin only)</li>
+                    <li>👤 <strong>Profile</strong> - Personal information</li>
+                    <li>🚪 <strong>Logout</strong> - Sign out (highlighted in red)</li>
+                </ul>
+            </div>
+            
+            <h4>📈 Section 2: Top 5 Most Popular Facilities (TOP 5 Fasiliti Paling Popular)</h4>
+            <p>This middle section provides insights into facility usage through visual charts and data tables:</p>
+            
+            <div class="step">
+                <h4>Pie Chart Analysis</h4>
+                <p>The pie chart shows the distribution of bookings among different facilities:</p>
+                <ul>
+                    <li><strong>Lab2 (Blue):</strong> Most popular facility with the largest share</li>
+                    <li><strong>Lab1 (Green):</strong> Second most popular facility</li>
+                    <li><strong>Lab3 (Yellow):</strong> Least popular facility with the smallest share</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Bar Chart Analysis</h4>
+                <p>The horizontal bar chart displays the "Number of Bookings" for each facility:</p>
+                <ul>
+                    <li><strong>Lab2:</strong> 5 bookings (longest bar)</li>
+                    <li><strong>Lab1:</strong> 4 bookings (medium bar)</li>
+                    <li><strong>Lab3:</strong> 1 booking (shortest bar)</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Data Table</h4>
+                <p>The table provides a clear numerical breakdown:</p>
+                <table>
+                    <tr>
+                        <th>Facility Name (Nama Fasiliti)</th>
+                        <th>Number of Bookings (Bilangan Tempahan)</th>
+                    </tr>
+                    <tr>
+                        <td>Lab2</td>
+                        <td>5</td>
+                    </tr>
+                    <tr>
+                        <td>Lab1</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>Lab3</td>
+                        <td>1</td>
+                    </tr>
+                </table>
+            </div>
+            
+            <h4>📋 Section 3: Latest Booking Records (Rekod Tempahan Terkini)</h4>
+            <p>The bottom section displays recent booking activities in a detailed table format:</p>
+            
+            <div class="step">
+                <h4>Booking Records Table</h4>
+                <p>The table shows the most recent booking requests with the following columns:</p>
+                <ul>
+                    <li><strong>User (Pengguna):</strong> Name of the person who made the booking</li>
+                    <li><strong>Facility (Fasiliti):</strong> The facility being booked</li>
+                    <li><strong>Start Time (Masa Mula):</strong> When the booking starts</li>
+                    <li><strong>End Time (Masa Tamat):</strong> When the booking ends</li>
+                    <li><strong>Status:</strong> Current status of the booking</li>
+                </ul>
+            </div>
+            
+            <div class="info">
+                <h4>Example Booking Record</h4>
+                <p>In the current view, there is one booking record:</p>
+                <ul>
+                    <li><strong>User:</strong> zero</li>
+                    <li><strong>Facility:</strong> Lab3</li>
+                    <li><strong>Start Time:</strong> 2025-07-30 07:30:00</li>
+                    <li><strong>End Time:</strong> 2025-07-30 08:00:00</li>
+                    <li><strong>Status:</strong> Belum Disemak (Unchecked)</li>
+                </ul>
+            </div>
+            
+            <h3>Sidebar Navigation Menu</h3>
+            <p>The sidebar (marked with house icon) provides access to all system functions:</p>
+            
+            <h4>For All Users:</h4>
+            <ul>
+                <li>🏠 <strong>Dashboard (Laman Utama)</strong> - System overview (currently active)</li>
+                <li>📊 <strong>View Teaching Records (Semakan Tempahan)</strong> - Browse teaching records</li>
+                <li>➕ <strong>Add Teaching Record</strong> - Create new teaching records</li>
+                <li>👤 <strong>Profile</strong> - Manage personal information</li>
+                <li>🚪 <strong>Logout</strong> - Sign out of the system</li>
+            </ul>
+            
+            <h4>For Administrators Only:</h4>
+            <ul>
+                <li>👥 <strong>Manage Users (Pengurusan Guru)</strong> - User administration</li>
+                <li>⚙️ <strong>Manage Class (Pengurusan Fasiliti)</strong> - Class management</li>
+                <li>📚 <strong>Manage Subject (Pengurusan Aduan)</strong> - Subject management</li>
+                <li>📑 <strong>Manage Chapter</strong> - Chapter management</li>
+            </ul>
+            
+            <h3>How to Use the Dashboard</h3>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Review the summary cards to get a quick overview of system status</p>
+                <p><strong>Step 2:</strong> Check the popular facilities section to understand usage patterns</p>
+                <p><strong>Step 3:</strong> Review recent booking records to see current activities</p>
+                <p><strong>Step 4:</strong> Use the sidebar navigation to access specific features</p>
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="teacher-functions">
+            <h2>6. Teacher Functions</h2>
+            
+            <h3>Add Teaching Record Page</h3>
+            
+            <p>The Add Teaching Record page allows teachers to create new teaching session records. The interface features a comprehensive form with intuitive controls and helpful guidance.</p>
+            
+            <h4>🔝 Top Navigation Bar</h4>
+            <div class="step">
+                <h4>Navigation Elements</h4>
+                <ul>
+                    <li><strong>e-RPH Logo:</strong> System branding with gear icon on the left</li>
+                    <li><strong>Welcome Message:</strong> "Welcome, admin" with user icon</li>
+                    <li><strong>Language Selector:</strong> "EN" (English) with globe icon and dropdown arrow</li>
+                    <li><strong>Theme Toggle:</strong> Circular button with yellow and purple halves</li>
+                    <li><strong>Logout Button:</strong> Blue logout button</li>
+                </ul>
+            </div>
+            
+            <h4>📋 Left Sidebar Navigation</h4>
+            <div class="step">
+                <h4>Sidebar Structure</h4>
+                <ul>
+                    <li><strong>Header:</strong> "e-RPH" title with "ADMIN" role indicator</li>
+                    <li><strong>Active Page:</strong> "Add Teaching Record" (➕) highlighted in blue</li>
+                    <li><strong>Other Menu Items:</strong> Dashboard, Manage Users, View Teaching Records, Manage Class, Manage Subject, Manage Chapter, Profile, Logout</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Main Content Area - Teaching Records Form</h4>
+            
+            <div class="step">
+                <h4>Page Banner</h4>
+                <ul>
+                    <li><strong>Title:</strong> "Teaching Records" in large white text with bar chart icon</li>
+                    <li><strong>Subtitle:</strong> "Add, edit, and manage teaching records"</li>
+                    <li><strong>Style:</strong> Prominent blue banner with gradient effect</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Add New Teaching Record Form</h4>
+                <p>The form is organized in a card-like section with the title "Add New Teaching Record" and contains several input fields arranged in two columns:</p>
+                
+                <h5>Form Fields (Row 1):</h5>
+                <ul>
+                    <li><strong>Class (Left):</strong> Dropdown with "select_class" placeholder and house icon</li>
+                    <li><strong>Subject (Right):</strong> Dropdown with "Please select subject" placeholder and book icon</li>
+                </ul>
+                
+                <h5>Form Fields (Row 2):</h5>
+                <ul>
+                    <li><strong>Textbook Name (Left):</strong> Dropdown with "Please select textbook" placeholder and document icon</li>
+                    <li><strong>Chapter (Right):</strong> Dropdown with "Please select chapter" placeholder and document icon</li>
+                </ul>
+                
+                <h5>Form Fields (Row 3):</h5>
+                <ul>
+                    <li><strong>Topic (Full Width):</strong> Text input with "Enter teaching topic" placeholder and document icon</li>
+                    <li><strong>Helper Text:</strong> "Enter the main topic or lesson content for this teaching session" in grey text below the input</li>
+                </ul>
+            </div>
+            
+            <h3>Adding Teaching Records - Step by Step</h3>
+            
+            <h4>Step 1: Access Add Teaching Record</h4>
+            <div class="step">
+                <p>Click "Add Teaching Record" (➕) in the sidebar or click the plus icon in the dashboard.</p>
+            </div>
+            
+            <h4>Step 2: Fill in Teaching Information</h4>
+            <div class="step">
+                <p>Complete the following fields in order:</p>
+                <ul>
+                    <li><strong>Class:</strong> Select the class you're teaching from the dropdown</li>
+                    <li><strong>Subject:</strong> Choose the subject from the dropdown</li>
+                    <li><strong>Textbook Name:</strong> Select the textbook from the dropdown</li>
+                    <li><strong>Chapter:</strong> Select the specific chapter from the dropdown</li>
+                    <li><strong>Topic:</strong> Enter the teaching topic in the text field</li>
+                </ul>
+            </div>
+            
+            <h4>Step 3: Additional Information</h4>
+            <div class="step">
+                <p>Complete the remaining fields:</p>
+                <ul>
+                    <li><strong>Teaching Date:</strong> Select the date using the date picker</li>
+                    <li><strong>Start Time:</strong> Enter start time using the time picker</li>
+                    <li><strong>End Time:</strong> Enter end time using the time picker</li>
+                    <li><strong>Notes:</strong> Add any additional notes (optional)</li>
+                </ul>
+            </div>
+            
+            <h4>Step 4: Submit Record</h4>
+            <div class="step">
+                <p>Review all information and click "Add Teaching Record" button. You will see a success message.</p>
+            </div>
+            
+            <h3>View Teaching Records Page</h3>
+            
+            <p>The View Teaching Records page provides comprehensive tools for browsing, filtering, and managing teaching records. The interface features a dark theme with advanced filtering options and detailed record listings.</p>
+            
+            <h4>🔝 Top Navigation Bar</h4>
+            <div class="step">
+                <h4>Navigation Elements</h4>
+                <ul>
+                    <li><strong>e-RPH Logo:</strong> System branding with gear icon</li>
+                    <li><strong>Welcome Message:</strong> "Welcome, admin" with purple user icon</li>
+                    <li><strong>Language Selector:</strong> "EN" (English) with globe icon and dropdown arrow</li>
+                    <li><strong>Theme Toggle:</strong> Circular button with half-filled circle icon</li>
+                    <li><strong>Logout Button:</strong> Blue logout button</li>
+                </ul>
+            </div>
+            
+            <h4>📋 Left Sidebar Navigation</h4>
+            <div class="step">
+                <h4>Active Page Indicator</h4>
+                <ul>
+                    <li><strong>Current Page:</strong> "View Teaching Records" (📊) highlighted in blue</li>
+                    <li><strong>Other Menu Items:</strong> Dashboard, Manage Users, Add Teaching Record, Manage Class, Manage Subject, Manage Chapter, Profile, Logout</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Main Content Area - Teaching Records Interface</h4>
+            
+            <div class="step">
+                <h4>Page Header Banner</h4>
+                <ul>
+                    <li><strong>Title:</strong> "Teaching Records" in large white text with colorful bar chart icon</li>
+                    <li><strong>Subtitle:</strong> "View and filter teaching records" with blue underline</li>
+                    <li><strong>Style:</strong> Large blue rectangular banner with gradient effect</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Filter Section</h4>
+                <p>A dark blue card with rounded corners containing comprehensive filtering options:</p>
+                <ul>
+                    <li><strong>Class Filter:</strong> Dropdown with house icon, currently set to "All Classes"</li>
+                    <li><strong>Subject Filter:</strong> Dropdown with book stack icon, currently set to "All Subjects"</li>
+                    <li><strong>Chapter Filter:</strong> Dropdown with document icon, currently set to "All Chapters"</li>
+                    <li><strong>Start Time Filter:</strong> Input field with alarm clock icon showing "-- : -- --" and clock selection icon</li>
+                    <li><strong>End Time Filter:</strong> Input field with alarm clock icon showing "-- : -- --" and clock selection icon</li>
+                    <li><strong>Topic Filter:</strong> Text input with document icon and "Enter teaching topic" placeholder</li>
+                    <li><strong>Filter Buttons:</strong> Blue "Apply Filters" button with filter icon and red "Clear Filters" button with trash icon</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Teaching Records Summary Section</h4>
+                <ul>
+                    <li><strong>Section Title:</strong> "Teaching Records Summary" with underline</li>
+                    <li><strong>Record Count:</strong> "2 Records Found" displayed prominently</li>
+                    <li><strong>Bulk Actions:</strong> "Select All" checkbox and blue "Export Selected PDF" button with document icon</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Teaching Records Table</h4>
+                <p>The table displays teaching records with the following columns:</p>
+                <ul>
+                    <li><strong>Checkbox:</strong> For individual record selection</li>
+                    <li><strong>ID:</strong> Unique record identifier</li>
+                    <li><strong>Class:</strong> Class name with form type (e.g., "teataete (Upper Form)")</li>
+                    <li><strong>Subject:</strong> Subject name</li>
+                    <li><strong>Chapter:</strong> Chapter title</li>
+                    <li><strong>Topic:</strong> Teaching topic</li>
+                    <li><strong>Publisher:</strong> User who created the record with role indicator</li>
+                    <li><strong>Teaching Date:</strong> Date of the teaching session</li>
+                    <li><strong>Week:</strong> Week number of the month</li>
+                    <li><strong>Actions:</strong> View and Delete buttons</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Example Teaching Records</h4>
+                <p>The table shows two teaching record examples:</p>
+                <ul>
+                    <li><strong>Record 1 (ID 52):</strong> Class "teataete (Upper Form)", Subject "gayyang", Chapter "oindada", Topic "1122", Publisher "tc1 (teacher)", Date "2025-09-12", Week 2, Actions: Green "VIEW" button with eye icon and red "DELETE" button with trash icon</li>
+                    <li><strong>Record 2 (ID 51):</strong> Class "mvsi (Lower Form)", Subject "gayyang", Chapter "oindada", Topic "113", Publisher "admin (admin)", Date "2025-09-09", Week 2, Actions: Green "VIEW" button with eye icon and red "DELETE" button with trash icon</li>
+                </ul>
+            </div>
+            
+            <h3>Viewing Teaching Records - Step by Step</h3>
+            
+            <h4>Step 1: Access Teaching Records</h4>
+            <div class="step">
+                <p>Click "View Teaching Records" (📊) in the sidebar.</p>
+            </div>
+            
+            <h4>Step 2: Use Filter Options</h4>
+            <div class="step">
+                <p>Use the comprehensive filter section to find specific records:</p>
+                <ul>
+                    <li><strong>Class Filter:</strong> Select specific class or "All Classes"</li>
+                    <li><strong>Subject Filter:</strong> Choose subject or "All Subjects"</li>
+                    <li><strong>Chapter Filter:</strong> Select chapter or "All Chapters"</li>
+                    <li><strong>Time Range:</strong> Set start and end times for filtering by time</li>
+                    <li><strong>Topic Search:</strong> Enter keywords to search by topic</li>
+                    <li><strong>Apply Filters:</strong> Click blue "Apply Filters" button to execute search</li>
+                    <li><strong>Clear Filters:</strong> Click red "Clear Filters" button to reset all filters</li>
+                </ul>
+            </div>
+            
+            <h4>Step 3: View Record Details</h4>
+            <div class="step">
+                <p>Click the green "VIEW" button next to any record to see complete information about the teaching session.</p>
+            </div>
+            
+            <h4>Step 4: Bulk Operations</h4>
+            <div class="step">
+                <p>Use bulk selection features:</p>
+                <ul>
+                    <li><strong>Select Individual Records:</strong> Use checkboxes next to specific records</li>
+                    <li><strong>Select All Records:</strong> Use "Select All" checkbox to select all visible records</li>
+                    <li><strong>Export Selected:</strong> Click "Export Selected PDF" to generate PDF report of selected records</li>
+                </ul>
+            </div>
+            
+            <h4>Step 5: Delete Records</h4>
+            <div class="step">
+                <p>Click the red "DELETE" button next to any record to remove it. Confirm deletion in the popup dialog.</p>
+            </div>
+            
+            <h3>Exporting Teaching Records</h3>
+            
+            <h4>Step 1: Select Records to Export</h4>
+            <div class="step">
+                <p>Use checkboxes to select specific records or use "Select All" to export all records.</p>
+            </div>
+            
+            <h4>Step 2: Choose Export Language</h4>
+            <div class="step">
+                <p>Select preferred language for the PDF: English, Chinese, Malay, or Auto Detect.</p>
+            </div>
+            
+            <h4>Step 3: Generate PDF</h4>
+            <div class="step">
+                <p>Click "Export Selected PDF" button. The system will generate a PDF report that you can download.</p>
+            </div>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="administrator-functions">
+            <h2>7. Administrator Functions</h2>
+            
+            <div class="highlight">
+                <p><strong>Note:</strong> Administrator functions are only available to users with admin role. Teachers cannot access these features.</p>
+            </div>
+            
+            <h3>User Management Page</h3>
+            
+            <p>The User Management page provides comprehensive tools for administrators to manage all system users. The interface features a dark theme with clear visual hierarchy and intuitive controls.</p>
+            
+            <h4>🔝 Top Navigation Bar</h4>
+            <div class="step">
+                <h4>Left Side Elements</h4>
+                <ul>
+                    <li><strong>e-RPH Logo:</strong> System branding with gear icon</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Right Side Elements</h4>
+                <ul>
+                    <li><strong>Welcome Message:</strong> "Welcome, admin" with user icon indicating current user</li>
+                    <li><strong>Language Selector:</strong> Dropdown showing "EN" (English) with globe icon</li>
+                    <li><strong>Theme Toggle:</strong> Circular button with half-moon/half-sun icon</li>
+                    <li><strong>Logout Button:</strong> Blue button for signing out</li>
+                </ul>
+            </div>
+            
+            <h4>📋 Left Sidebar Navigation</h4>
+            <div class="step">
+                <h4>Sidebar Header</h4>
+                <ul>
+                    <li><strong>e-RPH Title:</strong> System name with "ADMIN" role indicator below</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Navigation Menu Items</h4>
+                <ul>
+                    <li>🏠 <strong>Dashboard</strong> - System overview (highlighted in blue)</li>
+                    <li>👥 <strong>Manage Users</strong> - User administration (current page)</li>
+                    <li>📊 <strong>View Teaching Records</strong> - Browse teaching records</li>
+                    <li>➕ <strong>Add Teaching Record</strong> - Create new teaching records</li>
+                    <li>⚙️ <strong>Manage Class</strong> - Class management</li>
+                    <li>📚 <strong>Manage Subject</strong> - Subject management</li>
+                    <li>📑 <strong>Manage Chapter</strong> - Chapter management</li>
+                    <li>👤 <strong>Profile</strong> - Personal information</li>
+                    <li>🚪 <strong>Logout</strong> - Sign out (highlighted in red)</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Main Content Area - User Management</h4>
+            
+            <div class="step">
+                <h4>Page Header Section</h4>
+                <ul>
+                    <li><strong>Title:</strong> "User Management" in large blue text with two-person icon</li>
+                    <li><strong>Subtitle:</strong> "User Management" in smaller grey text</li>
+                    <li><strong>Create Button:</strong> Bright blue glowing button "+ CREATE NEW USER" for adding new users</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>User List Section</h4>
+                <ul>
+                    <li><strong>Section Title:</strong> "User List" with document icon</li>
+                    <li><strong>User Count Badge:</strong> Light blue pill-shaped badge showing "3 Users"</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>User List Table</h4>
+                <p>The table displays all system users with the following columns:</p>
+                <ul>
+                    <li><strong>ID:</strong> Unique user identifier</li>
+                    <li><strong>USERNAME:</strong> User's chosen username</li>
+                    <li><strong>USER ROLE:</strong> Role assigned to the user (with colored badges)</li>
+                    <li><strong>REGISTRATION DATE:</strong> Date and time when user registered</li>
+                    <li><strong>LAST LOGIN:</strong> Date and time of user's last login</li>
+                    <li><strong>ACTIONS:</strong> Buttons for editing or deleting users</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Example User Records</h4>
+                <p>The table shows three user records:</p>
+                <ul>
+                    <li><strong>User 1 (ID 3):</strong> Username "tc2", Role "TEACHER" (green badge), Registered "2025-08-26 11:52", Last Login "2025-08-29 08:59", Actions: EDIT (orange) and DELETE (red) buttons</li>
+                    <li><strong>User 2 (ID 2):</strong> Username "tc1", Role "TEACHER" (green badge), Registered "2025-08-12 15:34", Last Login "2025-09-12 13:32", Actions: EDIT (orange) and DELETE (red) buttons</li>
+                    <li><strong>User 3 (ID 1):</strong> Username "admin", Role "ADMIN" (red badge), Registered "2025-08-11 20:51", Last Login "2025-09-12 13:44", Actions: EDIT (orange) button only (no delete option for admin)</li>
+                </ul>
+            </div>
+            
+            <h3>User Management Functions</h3>
+            
+            <h4>Creating New Users</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Click "Manage Users" (👥) in the sidebar</p>
+                <p><strong>Step 2:</strong> Click "Create New User" button</p>
+                <p><strong>Step 3:</strong> Fill in user details:</p>
+                <ul>
+                    <li>Username (minimum 3 characters)</li>
+                    <li>Password (minimum 6 characters with letters and numbers)</li>
+                    <li>Role (Admin or Teacher)</li>
+                </ul>
+                <p><strong>Step 4:</strong> Click "Save User"</p>
+            </div>
+            
+            <h4>Editing Users</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Find the user in the user list and click "Edit" button</p>
+                <p><strong>Step 2:</strong> Modify information as needed:</p>
+                <ul>
+                    <li>Update username if needed</li>
+                    <li>Change password (leave blank to keep current)</li>
+                    <li>Modify user role</li>
+                </ul>
+                <p><strong>Step 3:</strong> Click "Update" to save changes</p>
+            </div>
+            
+            <h4>Deleting Users</h4>
+            
+            <div class="warning">
+                <p><strong>Warning:</strong> This action cannot be undone. All user data will be permanently deleted.</p>
+            </div>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Find the user in the list and click "Delete" button</p>
+                <p><strong>Step 2:</strong> Read the warning message and click "Confirm Delete" to proceed</p>
+            </div>
+            
+            <h3>Class Management</h3>
+            
+            <h4>Adding New Classes</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Click "Manage Class" (⚙️) in the sidebar</p>
+                <p><strong>Step 2:</strong> Click "Add New Class" button</p>
+                <p><strong>Step 3:</strong> Enter class information:</p>
+                <ul>
+                    <li>Class name (e.g., 1A, 2B)</li>
+                    <li>Form type (Lower Form or Upper Form)</li>
+                </ul>
+                <p><strong>Step 4:</strong> Click "Add Class"</p>
+            </div>
+            
+            <h4>Managing Existing Classes</h4>
+            <ul>
+                <li>View all existing classes</li>
+                <li>Edit class information</li>
+                <li>Delete classes (if not in use)</li>
+            </ul>
+            
+            <h3>Subject Management</h3>
+            
+            <h4>Adding New Subjects</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Click "Manage Subject" (📚) in the sidebar</p>
+                <p><strong>Step 2:</strong> Click "Add New Subject" button</p>
+                <p><strong>Step 3:</strong> Enter subject name (e.g., Mathematics, Physics)</p>
+                <p><strong>Step 4:</strong> Click "Add Subject"</p>
+            </div>
+            
+            <h4>Managing Existing Subjects</h4>
+            <ul>
+                <li>View all subjects with usage count</li>
+                <li>Edit subject names</li>
+                <li>Delete subjects (if not in use)</li>
+            </ul>
+            
+            <h3>Chapter Management</h3>
+            
+            <h4>Adding New Chapters</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Click "Manage Chapter" (📑) in the sidebar</p>
+                <p><strong>Step 2:</strong> Click "Add New Chapter" button</p>
+                <p><strong>Step 3:</strong> Fill in chapter details:</p>
+                <ul>
+                    <li>Select subject</li>
+                    <li>Enter textbook name</li>
+                    <li>Enter textbook number</li>
+                    <li>Enter chapter title</li>
+                </ul>
+                <p><strong>Step 4:</strong> Click "Add Chapter"</p>
+            </div>
+            
+            <h4>Managing Existing Chapters</h4>
+            <ul>
+                <li>View all chapters by subject</li>
+                <li>Edit chapter information</li>
+                <li>Delete chapters (if not in use)</li>
+            </ul>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="profile-management">
+            <h2>8. Profile Management</h2>
+            
+            <h3>Profile Page Overview</h3>
+            
+            <p>The Profile page allows users to manage their account information and settings. The interface features a clean three-card layout with distinct sections for viewing account details, editing profile information, and changing passwords.</p>
+            
+            <h4>🔝 Top Navigation Bar</h4>
+            <div class="step">
+                <h4>Navigation Elements</h4>
+                <ul>
+                    <li><strong>e-RPH Logo:</strong> System branding on the left</li>
+                    <li><strong>Welcome Message:</strong> "Welcome, admin" indicating current user</li>
+                    <li><strong>Language Selector:</strong> "EN" (English) with dropdown arrow</li>
+                    <li><strong>Theme Toggle:</strong> Circular button with purple and orange gradient</li>
+                    <li><strong>Logout Button:</strong> Blue logout button</li>
+                </ul>
+            </div>
+            
+            <h4>📋 Left Sidebar Navigation</h4>
+            <div class="step">
+                <h4>Active Page Indicator</h4>
+                <ul>
+                    <li><strong>Current Page:</strong> "Profile" (👤) highlighted in light blue</li>
+                    <li><strong>Other Menu Items:</strong> Dashboard, Manage Users, View Teaching Records, Add Teaching Record, Manage Class, Manage Subject, Manage Chapter, Logout</li>
+                </ul>
+            </div>
+            
+            <h4>📊 Main Content Area - Profile Management</h4>
+            
+            <div class="step">
+                <h4>Page Header</h4>
+                <ul>
+                    <li><strong>Title:</strong> "Profile" in large text</li>
+                    <li><strong>Subtitle:</strong> "Manage your account information and settings"</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Three-Card Layout</h4>
+                <p>The main content area is divided into three distinct cards, each with light grey borders and dark backgrounds:</p>
+            </div>
+            
+            <h4>📋 Card 1: Account Information (Left Card)</h4>
+            <div class="step">
+                <h4>Card Header</h4>
+                <ul>
+                    <li><strong>Title:</strong> "Account Information" with document icon</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Account Details</h4>
+                <ul>
+                    <li><strong>Username:</strong> "admin" displayed next to the label</li>
+                    <li><strong>User Role:</strong> Red-bordered box containing person icon, "Admin" text, and description "Full system access and user management"</li>
+                    <li><strong>Registration Date:</strong> "2025-08-11 20:51" displayed</li>
+                    <li><strong>Last Login:</strong> "2025-09-12 13:44" displayed</li>
+                </ul>
+            </div>
+            
+            <h4>✏️ Card 2: Edit Profile (Middle Card)</h4>
+            <div class="step">
+                <h4>Card Header</h4>
+                <ul>
+                    <li><strong>Title:</strong> "Edit Profile" with pencil icon</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Edit Form</h4>
+                <ul>
+                    <li><strong>New Username Label:</strong> "New Username" field label</li>
+                    <li><strong>Username Input:</strong> Text field pre-filled with "admin"</li>
+                    <li><strong>Update Button:</strong> Bright blue "Update Username" button</li>
+                </ul>
+            </div>
+            
+            <h4>🔒 Card 3: Change Password (Right Card)</h4>
+            <div class="step">
+                <h4>Card Header</h4>
+                <ul>
+                    <li><strong>Title:</strong> "Change Password" with padlock icon</li>
+                </ul>
+            </div>
+            
+            <div class="step">
+                <h4>Password Form</h4>
+                <ul>
+                    <li><strong>Current Password:</strong> Empty input field for current password</li>
+                    <li><strong>New Password:</strong> Empty input field for new password</li>
+                    <li><strong>Password Requirements:</strong> Small text note "Password must be at least 6 characters with letters and numbers"</li>
+                    <li><strong>Confirm Password:</strong> Empty input field for password confirmation</li>
+                    <li><strong>Change Button:</strong> Bright blue "Change Password" button</li>
+                </ul>
+            </div>
+            
+            <h3>Profile Management - Step by Step</h3>
+            
+            <h4>Step 1: Access Profile</h4>
+            <div class="step">
+                <p>Click "Profile" (👤) in the sidebar or click on your username in the top-right corner.</p>
+            </div>
+            
+            <h4>Step 2: View Account Information</h4>
+            <div class="step">
+                <p>Review your account details in the left card:</p>
+                <ul>
+                    <li>Check your current username</li>
+                    <li>Verify your user role and permissions</li>
+                    <li>Note your registration date</li>
+                    <li>Check your last login time</li>
+                </ul>
+            </div>
+            
+            <h4>Step 3: Edit Username (Optional)</h4>
+            <div class="step">
+                <p>To change your username:</p>
+                <ul>
+                    <li><strong>Step 1:</strong> Enter new username in the "New Username" field</li>
+                    <li><strong>Step 2:</strong> Click the blue "Update Username" button</li>
+                    <li><strong>Note:</strong> Username must be unique and at least 3 characters</li>
+                </ul>
+            </div>
+            
+            <h4>Step 4: Change Password (Optional)</h4>
+            <div class="step">
+                <p>To change your password:</p>
+                <ul>
+                    <li><strong>Step 1:</strong> Enter your current password</li>
+                    <li><strong>Step 2:</strong> Enter your new password</li>
+                    <li><strong>Step 3:</strong> Confirm your new password</li>
+                    <li><strong>Step 4:</strong> Click the blue "Change Password" button</li>
+                    <li><strong>Note:</strong> Password must be at least 6 characters with letters and numbers</li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="system-settings">
+            <h2>9. System Settings</h2>
+            
+            <h3>Language Settings</h3>
+            
+            <h4>Changing Interface Language</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Look for the language dropdown in the top navigation bar</p>
+                <p><strong>Step 2:</strong> Choose from available options:</p>
+                <ul>
+                    <li>🌐 EN (English)</li>
+                    <li>🇲🇾 BM (Malay)</li>
+                </ul>
+                <p><strong>Step 3:</strong> The interface will immediately change to the selected language</p>
+            </div>
+            
+            <h3>Theme Settings</h3>
+            
+            <h4>Switching Themes</h4>
+            
+            <div class="step">
+                <p><strong>Step 1:</strong> Click the theme button (🌓) in the top navigation bar</p>
+                <p><strong>Step 2:</strong> Choose your preferred theme:</p>
+                <ul>
+                    <li><strong>Light Theme:</strong> Bright, clean interface</li>
+                    <li><strong>Dark Theme:</strong> Dark background with light text</li>
+                </ul>
+                <p><strong>Note:</strong> Your preference will be saved automatically</p>
+            </div>
+            
+            <h3>Display Mode</h3>
+            
+            <h4>Desktop Mode</h4>
+            <ul>
+                <li>Full-featured interface</li>
+                <li>All features available</li>
+                <li>Recommended for desktop computers</li>
+            </ul>
+            
+            <h4>Mobile Mode</h4>
+            <ul>
+                <li>Optimized for mobile devices</li>
+                <li>Simplified interface</li>
+                <li>Touch-friendly controls</li>
+            </ul>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="troubleshooting">
+            <h2>10. Troubleshooting</h2>
+            
+            <h3>Common Issues</h3>
+            
+            <h4>Cannot Login</h4>
+            <div class="warning">
+                <ul>
+                    <li>Verify username and password</li>
+                    <li>Check internet connection</li>
+                    <li>Clear browser cache</li>
+                    <li>Contact administrator</li>
+                </ul>
+            </div>
+            
+            <h4>Pages Not Loading</h4>
+            <div class="warning">
+                <ul>
+                    <li>Refresh the page (F5 or Ctrl+R)</li>
+                    <li>Check internet connection</li>
+                    <li>Try a different browser</li>
+                    <li>Clear browser cache and cookies</li>
+                </ul>
+            </div>
+            
+            <h4>Features Not Working</h4>
+            <div class="warning">
+                <ul>
+                    <li>Ensure JavaScript is enabled</li>
+                    <li>Check browser compatibility</li>
+                    <li>Clear browser cache and cookies</li>
+                    <li>Contact system administrator</li>
+                </ul>
+            </div>
+            
+            <h4>PDF Export Issues</h4>
+            <div class="warning">
+                <ul>
+                    <li>Check if popup blockers are disabled</li>
+                    <li>Ensure sufficient disk space</li>
+                    <li>Try a different browser</li>
+                    <li>Contact administrator if problem persists</li>
+                </ul>
+            </div>
+            
+            <h3>Error Messages</h3>
+            
+            <table>
+                <tr>
+                    <th>Error Message</th>
+                    <th>Solution</th>
+                </tr>
+                <tr>
+                    <td>"Invalid username or password"</td>
+                    <td>Double-check your credentials or contact administrator to reset password</td>
+                </tr>
+                <tr>
+                    <td>"Session expired"</td>
+                    <td>Log in again or check if you've been inactive too long</td>
+                </tr>
+                <tr>
+                    <td>"Access denied"</td>
+                    <td>You don't have permission for this feature. Contact administrator for access</td>
+                </tr>
+                <tr>
+                    <td>"Database error"</td>
+                    <td>Contact system administrator immediately. This indicates a system problem</td>
+                </tr>
+            </table>
+            
+            <h3>Getting Help</h3>
+            
+            <h4>Contact Administrator</h4>
+            <ul>
+                <li>For account issues</li>
+                <li>For technical problems</li>
+                <li>For feature requests</li>
+                <li>For system errors</li>
+            </ul>
+            
+            <h4>System Status</h4>
+            <ul>
+                <li>Check if the system is online</li>
+                <li>Look for maintenance notifications</li>
+                <li>Contact administrator if system is down</li>
+            </ul>
+        </div>
+
+        <div class="page-break"></div>
+
+        <div id="appendix">
+            <h2>11. Appendix</h2>
+            
+            <h3>Keyboard Shortcuts</h3>
+            <table>
+                <tr>
+                    <th>Shortcut</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td><span class="code">F5</span></td>
+                    <td>Refresh page</td>
+                </tr>
+                <tr>
+                    <td><span class="code">Ctrl + F5</span></td>
+                    <td>Force refresh (clear cache)</td>
+                </tr>
+                <tr>
+                    <td><span class="code">Ctrl + R</span></td>
+                    <td>Refresh page</td>
+                </tr>
+                <tr>
+                    <td><span class="code">Escape</span></td>
+                    <td>Close dialogs</td>
+                </tr>
+                <tr>
+                    <td><span class="code">Tab</span></td>
+                    <td>Navigate between form fields</td>
+                </tr>
+                <tr>
+                    <td><span class="code">Enter</span></td>
+                    <td>Submit forms</td>
+                </tr>
+            </table>
+            
+            <h3>Browser Compatibility</h3>
+            
+            <h4>Supported Browsers:</h4>
+            <ul>
+                <li>Google Chrome (recommended)</li>
+                <li>Mozilla Firefox</li>
+                <li>Microsoft Edge</li>
+                <li>Safari</li>
+                <li>Opera</li>
+            </ul>
+            
+            <h4>Unsupported Browsers:</h4>
+            <ul>
+                <li>Internet Explorer (any version)</li>
+                <li>Very old browser versions</li>
+            </ul>
+            
+            <h3>File Formats</h3>
+            
+            <h4>Supported for Export:</h4>
+            <ul>
+                <li>PDF (Portable Document Format)</li>
+            </ul>
+            
+            <h4>Supported for Import:</h4>
+            <ul>
+                <li>None (manual entry only)</li>
+            </ul>
+            
+            <h3>System Information</h3>
+            <ul>
+                <li><strong>Version:</strong> 1.0</li>
+                <li><strong>Last Updated:</strong> 2024</li>
+                <li><strong>Supported Languages:</strong> English, Chinese, Malay</li>
+                <li><strong>Database:</strong> MySQL</li>
+                <li><strong>Server:</strong> Apache/PHP</li>
+            </ul>
+            
+            <h3>Contact Information</h3>
+            <div class="info">
+                <p>For technical support or questions about this system, please contact your system administrator.</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 50px; text-align: center; border-top: 2px solid #3498db; padding-top: 20px;">
+            <p><strong>End of User Manual</strong></p>
+            <p><em>This manual covers the basic functionality of the e-RPH system. For advanced features or specific use cases, please consult with your system administrator.</em></p>
+        </div>
+    </div>
+</body>
+</html>

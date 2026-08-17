@@ -1,0 +1,23 @@
+# 设置默认页面
+DirectoryIndex login.php
+
+# 启用 URL 重写
+RewriteEngine On
+
+# 如果请求的不是文件，则重定向到 login.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^$ login.php [L]
+
+# 设置安全头
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# 禁用目录浏览
+Options -Indexes
+
+# 设置默认字符集
+AddDefaultCharset UTF-8
